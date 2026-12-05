@@ -461,3 +461,16 @@ internet address representation in C
 - A way to speack to other programs using standard Unix file descriptors, including IP packets.
   - builds on top of TCP and UDP and uses port numbers
   - udp port numbder 53, DNS
+
+
+=======
+# /etc/resolv.conf
+- Application uses /etc/host or DNS lookup.
+- it uses resolv.conf to decide which DNS server to talk to.
+- nameserver, an IP address of a DNS server.
+- On a system managed by sysemd-resolved, you will see:
+  - nameserver 127.0.0.53
+  - nameserver 127.0.0.1
+- seacrch corp.example.com or domain corp.example.com
+  - if you run ping web01, the resolver will try web01.corp.example.com
+
