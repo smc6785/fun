@@ -22,7 +22,7 @@ int main(){
   //inet_pton(AF_INET, "127.0.0.1", &server_address.sin_addr);
   // connection request
   int connection_status;
-  connection_status = connect(network_socket,(struct sockaddi*) &server_address, sizeof(server_address));
+  connection_status = connect(network_socket,(const struct sockaddr*) &server_address, sizeof(server_address));
   
   if(connection_status == -1){
     printf("error\n\n");

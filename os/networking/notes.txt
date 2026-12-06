@@ -474,3 +474,13 @@ internet address representation in C
 - seacrch corp.example.com or domain corp.example.com
   - if you run ping web01, the resolver will try web01.corp.example.com
 
+========
+# ff02::1
+- ping ff02::1%eth1
+- git clone admin@[fe80::1c61:40fc:1394:7343%eth0]:~/Desktop/fun
+- ssh admin@fe80::e65f:1ff:fe5f:afec%en5
+- ssh -L 8080:localhost:8080 admin@192.168.0.14
+  - forward 8080 on 192.168.0.14 to 8080 on localhost
+- ssh -R 8080:localhost:8080 admin@192.168.0.26
+  - forward 8080 on localhost to port 8080 on 192.168.0.26
+
