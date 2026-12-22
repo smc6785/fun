@@ -1,3 +1,3 @@
-xmodmap -e "pointer = 1 2 3 5 4"
 xrdb -merge ~/.Xresources
+setxkbmap -option caps:escape
 xsetroot -solid gray
